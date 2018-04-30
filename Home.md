@@ -7,7 +7,7 @@ For people needs to level up with:
 The quickest way to know what the available API endpoints:
 
 | service | service definition | service | 
-| ------|-------------| ------------ |
+| ------|-------------|------------|
 | profile | https://sitelogdev-webservices.geodesy.linz.io/profile | |
 |siteLogs | https://sitelogdev-webservices.geodesy.linz.io/profile/siteLogs| https://sitelogdev-webservices.geodesy.linz.io/siteLog |
 |corsNetworks | https://sitelogdev-webservices.geodesy.linz.io/profile/corsNetworks|https://sitelogdev-webservices.geodesy.linz.io/corsNetworks/ |
