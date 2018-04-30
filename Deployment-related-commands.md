@@ -11,4 +11,7 @@ aws ec2 describe-instances --profile linz| jq -r \
 
 (retrieve RDS' addresses)
 aws rds describe-db-instances --profile linz |jq -C -r '.DBInstances[].Endpoint.Address'
+
+(retrieve Lambda functions)
+aws lambda list-functions |jq -r '.Functions[].Handler'
 ```
