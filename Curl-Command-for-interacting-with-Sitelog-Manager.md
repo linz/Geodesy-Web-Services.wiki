@@ -4,6 +4,45 @@ refer to https://spring.io/guides/gs/rest-hateoas/, if you need some help in rea
 
 `curl -s  https://sitelogdev-webservices.geodesy.linz.io/profile/ |jq -r '._links| to_entries[] | "\(.key), \(.value | .href)"'`
 
+for example:
+```json
+{
+    alps: {
+        version: "1.0",
+        descriptors: [{
+                id: "siteLog-representation",
+                href: "https://sitelogdev-webservices.geodesy.linz.io/profile/siteLogs",
+                descriptors: [{
+                        name: "id",
+                        type: "SEMANTIC"
+                    },
+                    {
+                        name: "entryDate",
+                        type: "SEMANTIC"
+                    },
+                    {
+                        name: "lastModifiedDate",
+                        type: "SEMANTIC"
+                    },
+                    {
+                        name: "siteLogText",
+                        type: "SEMANTIC"
+                    }
+                ]
+            },
+            {
+                name: "findByFourCharacterId",
+                type: "SAFE",
+                descriptors: [{
+                    name: "id",
+                    type: "SEMANTIC"
+                }]
+            }
+        ]
+    }
+}
+```
+
 ## Retrieving/Listing the data records from Webservices endpoints
 
 Note: The public can always execute READ from API, so you don't need authorisation or authenticating yourself before using those services.
